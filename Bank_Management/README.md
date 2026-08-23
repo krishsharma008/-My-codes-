@@ -10,13 +10,13 @@
 +----------------------+----------------------------------------------------------------+
 | Feature              | Description                                                    |
 +----------------------+----------------------------------------------------------------+
-| 🔐 Admin Portal      | Secure login system with username/password & attempt limits.   |
-| 💳 Account Ops       | Create, Search, Display, Balance Check, and Delete accounts.   |
-| 💵 Deposit & Withdraw| Instant balance updates with validation checks on amounts.    |
-| 💸 Funds Transfer    | Inter-account transfers with 4-digit PIN authentication & receipt|
-| 📜 Transaction Logs  | Logs all transfers and displays detailed transfer history.     |
-| 🔑 PIN Security      | Secure 4-digit PIN creation & password change workflow.        |
-| 💾 Data Persistence  | Automatic load/save operations using flat text databases.      |
+| 1.🔐 Admin Portal      | Secure login system with username/password & attempt limits.   |
+| 2.💳 Account Ops       | Create, Search, Display, Balance Check, and Delete accounts.   |
+| 3.💵 Deposit & Withdraw| Instant balance updates with validation checks on amounts.    |
+| 4.💸 Funds Transfer    | Inter-account transfers with 4-digit PIN authentication & receipt|
+| 5.📜 Transaction Logs  | Logs all transfers and displays detailed transfer history.     |
+| 6.🔑 PIN Security      | Secure 4-digit PIN creation & password change workflow.        |
+| 7.💾 Data Persistence  | Automatic load/save operations using flat text databases.      |
 +----------------------+----------------------------------------------------------------+
 ---
 
@@ -109,17 +109,8 @@ Windows:
 DOS
 bank_management.exe
 📁 Repository Structure
-Plaintext
 Bank_Management/
 ├── bank_management.cpp    # Primary C++ source code file
 ├── Bank.txt               # Main account database (Auto-generated)
 ├── Transaction.txt        # Transaction ledger database (Auto-generated)
 └── README.md              # Project documentation
-
-
-
-
-
-
-
-##🛠️ Technical Concepts & Architect
